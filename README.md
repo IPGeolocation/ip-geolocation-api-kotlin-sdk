@@ -57,7 +57,7 @@ implementation 'io.ipgeolocation:ipgeolocation-kotlin-sdk:1.0.2'
 
 All public types live under the `io.ipgeolocation.sdk` package. Your IDE will auto-import the classes used in the examples below.
 
-### Building from source
+### Building from Source
 
 If you want to build the SDK locally instead of pulling it from Maven Central, clone the repository and install it into your local Maven cache:
 
@@ -428,17 +428,17 @@ try {
 ## Frequently Asked Questions
 
 <details>
-<summary>Can I request XML and still get typed models?</summary>
+<summary>Can I Request XML and Still Get Typed Models?</summary>
 No. Typed methods only support JSON. Use `lookupIpGeolocationRaw` or `bulkLookupIpGeolocationRaw` for XML.
 </details>
 
 <details>
-<summary>Why are many response fields nullable?</summary>
+<summary>Why Are Many Response Fields Nullable?</summary>
 Nullable fields let the SDK preserve omitted fields instead of inventing default values for data the API did not send.
 </details>
 
 <details>
-<summary>Does domain lookup work on the free plan?</summary>
+<summary>Does Domain Lookup Work on the Free Plan?</summary>
 No. Domain lookup is a paid-plan feature.
 </details>
 
